@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kamari Art Box | Tienda de Regalos</title>
+  <style>
+    :root{
+      --rosa:#f7a1c4;
+      --rosa-suave:#fde7f1;
+      --blanco:#ffffff;
+      --gris:#555;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: var(--rosa-suave);
+      color:#333;
+    }
+    header{
+      background: var(--blanco);
+      padding:20px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      box-shadow:0 4px 10px rgba(0,0,0,0.08);
+    }
+    header h1{
+      color:var(--rosa);
+    }
+    nav a{
+      margin-left:20px;
+      text-decoration:none;
+      color:#333;
+      font-weight:500;
+    }
+    nav a:hover{color:var(--rosa)}
+    .hero{
+      background: linear-gradient(rgba(247,161,196,0.6), rgba(247,161,196,0.6)), url('https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1350&q=80');
+      background-size:cover;
+      background-position:center;
+      color:var(--blanco);
+      text-align:center;
+      padding:120px 20px;
+    }
+    .hero h2{font-size:3em;margin-bottom:10px}
+    .hero p{font-size:1.2em;margin-bottom:20px}
+    .btn{
+      background:var(--blanco);
+      color:var(--rosa);
+      padding:12px 25px;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:bold;
+    }
+    section{
+      padding:60px 40px;
+      max-width:1200px;
+      margin:auto;
+    }
+    section h3{
+      text-align:center;
+      color:var(--rosa);
+      margin-bottom:40px;
+      font-size:2em;
+    }
+    .productos{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:30px;
+    }
+    .card{
+      background:var(--blanco);
+      border-radius:15px;
+      box-shadow:0 6px 15px rgba(0,0,0,0.1);
+      text-align:center;
+      padding:20px;
+    }
+    .card img{
+      width:100%;
+      border-radius:10px;
+      margin-bottom:15px;
+    }
+    .card h4{margin-bottom:10px}
+    .card p{color:var(--gris)}
+    .nosotros{
+      background:var(--blanco);
+      border-radius:20px;
+      box-shadow:0 6px 15px rgba(0,0,0,0.08);
+      text-align:center;
+    }
+    footer{
+      background:var(--rosa);
+      color:var(--blanco);
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="LOGO-CAMBIAR.png" alt="Kamari Art Box" style="height:60px">
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section class="hero" id="inicio">
+  <h2>Regalos que enamoran</h2>
+  <p>Detalles únicos para cada ocasión especial</p>
+  <a href="#productos" class="btn">Ver productos</a>
+</section>
+
+<section id="productos">
+  <h3>Nuestros Regalos</h3>
+  <div class="productos">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=600&q=80" alt="Caja de regalo" />
+      <h4>Caja Sorpresa</h4>
+      <p>Perfecta para cumpleaños y aniversarios</p>
+      <p><strong>$25</strong></p>
+      <a class="btn" href="https://wa.me/51921086680?text=Hola,%20me%20interesa%20este%20producto">Pedir por WhatsApp</a>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1607346256330-dee7af15f7c5?auto=format&fit=crop&w=600&q=80" alt="Peluches" />
+      <h4>Peluches</h4>
+      <p>Suaves y adorables para regalar amor</p>
+      <p><strong>$18</strong></p>
+      <a class="btn" href="https://wa.me/51921086680?text=Hola,%20me%20interesa%20este%20producto">Pedir por WhatsApp</a>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1543087903-1ac2ec7aa8c5?auto=format&fit=crop&w=600&q=80" alt="Tazas personalizadas" />
+      <h4>Tazas Personalizadas</h4>
+      <p>Un detalle único con tu mensaje</p>
+      <p><strong>$12</strong></p>
+      <a class="btn" href="https://wa.me/51921086680?text=Hola,%20me%20interesa%20este%20producto">Pedir por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="nosotros" class="nosotros">
+  <h3>Sobre Nosotros</h3>
+  <p>Somos una tienda dedicada a crear regalos especiales con amor y dedicación. Nuestro objetivo es ayudarte a sorprender y emocionar a quienes más quieres.</p>
+</section>
+
+<section id="contacto">
+  <h3>Contacto</h3>
+  <p style="text-align:center">📞 555-123-4567 | ✉️ contacto@dulcedetalle.com</p>
+</section>
+
+<footer>
+  <p>© 2025 Dulce Detalle - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
